@@ -10,7 +10,7 @@ Day to day I:
 - Deliver frontend for EU research projects
 - Design the mockups and user flows before I build them
 
-I work with:
+I work mostly with:
 
 - JavaScript & TypeScript
 - Vue.js, Nuxt.js, Pinia
