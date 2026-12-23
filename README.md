@@ -24,7 +24,7 @@ I also like the design side, so I spend a lot of time in:
 - Claude Design (design systems, prototypes)
 - Canva (for the quick things)
 
-[LinkedIn](https://www.linkedin.com/in/rizoudievgenia) · [Email](mailto:rizoudievgenia@hotmail.com)
+[LinkedIn](https://www.linkedin.com/in/rizoudievgenia) · [Email](mailto:rizoudievgenia@hotmail.com) · [Website](https://evgenia-rizoudi.com/) 
 
 <!---
 EvgeniaRizoudi/EvgeniaRizoudi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
